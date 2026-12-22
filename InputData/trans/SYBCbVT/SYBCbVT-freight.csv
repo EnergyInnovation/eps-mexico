@@ -1,6 +1,6 @@
 Battery Capacity (MW*hr/vehicle,battery electric vehicle,natural gas vehicle,gasoline vehicle,diesel vehicle,plugin hybrid vehicle,LPG vehicle,hydrogen vehicle,nonroad vehicle
-LDVs,0.1411,0,0,0,0.027029215,0,0,0
-HDVs,0.9493,0,0,0,0,0,0,0
+LDVs,0.14107409433855447,0,0,0,0.027029215129657617,0,0,0
+HDVs,0.9492888097395262,0,0,0,0,0,0,0
 aircraft,0,0,0,0,0,0,0,0
 rail,0,0,0,0,0,0,0,0
 ships,0,0,0,0,0,0,0,0

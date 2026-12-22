@@ -1,11 +1,11 @@
-Year,heating,cooling & ventilation,envelope,lighting,appliances,other,,
-electricity (BTU),2.71E+11,3.31E+13,0,2.01E+13,8.87E+12,3.17E+10,,
-coal (BTU),0.00E+00,0.00E+00,0,0.00E+00,0.00E+00,0.00E+00,,
-natural gas (BTU),5.76E+12,0.00E+00,0,0.00E+00,0.00E+00,3.24E+12,,
-petroleum diesel (BTU),0.00E+00,0.00E+00,0,0.00E+00,0.00E+00,0.00E+00,,
-heat (BTU),0.00E+00,0.00E+00,0,0.00E+00,0.00E+00,5.65E+12,,
-biomass (BTU),1.17E+13,0.00E+00,0,0.00E+00,0.00E+00,6.59E+12,,
-kerosene (BTU),0.00E+00,0.00E+00,0,0.00E+00,0.00E+00,0.00E+00,,
-heavy or residual fuel oil (BTU),0.00E+00,0.00E+00,0,0.00E+00,0.00E+00,0.00E+00,,
-LPG propane or butane (BTU),4.22E+13,0.00E+00,0,0.00E+00,1.11E+13,1.89E+13,,
-hydrogen (BTU),0.00E+00,0.00E+00,0,0.00E+00,0.00E+00,0.00E+00,,
+Year,heating,cooling & ventilation,envelope,lighting,appliances,other
+electricity (BTU),271393512709.30023,33104651613902.15,0,20092957979249.094,8868933260308.826,31721319667.320805
+coal (BTU),0,0,0,0,0,0
+natural gas (BTU),5763032199542.357,0,0,0,0,3241705612242.576
+petroleum diesel (BTU),0,0,0,0,0,0
+heat (BTU),0,0,0,0,0,5649288142972.442
+biomass (BTU),11706159155320.414,0,0,0,0,6587676609674.239
+kerosene (BTU),0,0,0,0,0,0
+heavy or residual fuel oil (BTU),0,0,0,0,0,0
+LPG propane or butane (BTU),42229270577432.08,0,0,0,11078874351701.111,18919330992762.805
+hydrogen (BTU),0,0,0,0,0,0

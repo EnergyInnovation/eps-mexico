@@ -1,25 +1,25 @@
 Unit: liters/(MW*hour),Water demand
-hard coal,54578
-natural gas steam turbine,30331
-natural gas combined cycle,4160
-nuclear,63250
+hard coal,54577.83755331373
+natural gas steam turbine,30331.387156235895
+natural gas combined cycle,4159.924535898999
+nuclear,63249.562164099065
 hydro,0
 onshore wind,0
-solar PV,20
-solar thermal,2104
-biomass,13891
-geothermal,4930
-petroleum,23313
-natural gas peaker,30331
-lignite,54578
+solar PV,20.000187272534593
+solar thermal,2103.5281074696754
+biomass,13890.685457655
+geothermal,4930.333761482532
+petroleum,23313.172724314474
+natural gas peaker,30331.387156235895
+lignite,54577.83755331373
 offshore wind,0
-crude oil,23313
-heavy or residual fuel oil,23313
-municipal solid waste,13891
-hard coal w CCS,54578
-natural gas combined cycle w CCS,4160
-biomass w CCS,13891
-lignite w CCS,54578
-small modular reactor,63250
-hydrogen combustion turbine,30331
-hydrogen combined cycle,4160
+crude oil,23313.172724314474
+heavy or residual fuel oil,23313.172724314474
+municipal solid waste,13890.685457655
+hard coal w CCS,54577.83755331373
+natural gas combined cycle w CCS,4159.924535898999
+biomass w CCS,13890.685457655
+lignite w CCS,54577.83755331373
+small modular reactor,63249.562164099065
+hydrogen combustion turbine,30331.387156235895
+hydrogen combined cycle,4159.924535898999

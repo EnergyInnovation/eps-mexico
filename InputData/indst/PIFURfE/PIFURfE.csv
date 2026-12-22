@@ -1,9 +1,9 @@
 Unit: dimensionless (percent reduction in fuel use),Perc Reduction in Fuel Use
-boilers,0.67
-nonboiler low temp,0.67
-nonboiler med temp,0.24
-nonboiler high temp,0.24
-cooling,0.24
-machine drive,0.24
-electrochemical,0.24
-other process,0.24
+boilers,0.6739999999999999
+nonboiler low temp,0.6739999999999999
+nonboiler med temp,0.2352609797240277
+nonboiler high temp,0.2352609797240277
+cooling,0.2352609797240277
+machine drive,0.2352609797240277
+electrochemical,0.2352609797240277
+other process,0.2352609797240277
