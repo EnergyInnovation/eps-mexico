@@ -1,7 +1,7 @@
 ,Values
 electricity if,1
-hard coal if,0.5700483091787439
-natural gas if,0.7195121951219512
+hard coal if,0.5700
+natural gas if,0.7195
 biomass if,1
 petroleum diesel if,1
 heat if,1
