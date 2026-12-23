@@ -1,11 +1,11 @@
 Year,heating,cooling & ventilation,envelope,lighting,appliances,other
-electricity (BTU),0,0,0,5440757372594.265,0,17042651142725.59
+electricity (BTU),0,6242502561827.675,0,5412823637501.829,24879824331370.28,0
 coal (BTU),0,0,0,0,0,0
 natural gas (BTU),0,0,0,0,0,0
 petroleum diesel (BTU),0,0,0,0,0,0
-heat (BTU),0,0,0,0,0,0
-biomass (BTU),0,0,0,0,0,0
+heat (BTU),0,0,0,0,0,4222312960015.36
+biomass (BTU),105575131787745.77,0,0,0,0,33443452057668.39
 kerosene (BTU),0,0,0,0,0,0
 heavy or residual fuel oil (BTU),0,0,0,0,0,0
-LPG propane or butane (BTU),0,0,0,0,0,0
+LPG propane or butane (BTU),17392827830488.238,0,0,0,0,5509594862411.811
 hydrogen (BTU),0,0,0,0,0,0
